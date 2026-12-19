@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontak dan Tim | UKM Filia of God</title>
+  <meta name="description" content="Kirim pesan atau aspirasi ke UKM Filia of God dan kenali tim pembuat website ini.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+  <header class="site-header" id="site-header"></header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <h1>Kontak dan Tim</h1>
+        <p>Punya pertanyaan, doa, atau aspirasi? Tulis di sini, kami akan membacanya.</p>
+      </div>
+    </section>
+
+    <section class="section section-tight" aria-label="Informasi kontak">
+      <div class="container">
+        <h2 class="sr-only">Informasi kontak</h2>
+        <div class="grid grid-3" id="kontak-cards"></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0" aria-labelledby="judul-form">
+      <div class="container grid grid-2">
+        <div class="panel">
+          <h2 id="judul-form">Kirim pesan</h2>
+          <form class="form" id="form-kontak" novalidate>
+            <div class="field">
+              <label for="nama">Nama lengkap</label>
+              <input type="text" id="nama" name="nama" autocomplete="name" aria-describedby="err-nama">
+              <small class="error-msg" id="err-nama"></small>
+            </div>
+            <div class="field">
+              <label for="kontak">Nomor WhatsApp atau email</label>
+              <input type="text" id="kontak" name="kontak" autocomplete="off" placeholder="08xxxxxxxxxx atau nama@email.com" aria-describedby="hint-kontak err-kontak">
+              <span class="hint" id="hint-kontak">Nomor WA diawali 08, 10 sampai 13 digit.</span>
+              <small class="error-msg" id="err-kontak"></small>
+            </div>
+            <div class="field">
+              <label for="pesan">Pesan atau aspirasi</label>
+              <textarea id="pesan" name="pesan" maxlength="500" aria-describedby="err-pesan"></textarea>
+              <small class="error-msg" id="err-pesan"></small>
+            </div>
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+            <div><button class="btn" type="submit">Kirim pesan</button></div>
+          </form>
+        </div>
+
+        <article class="card photo-card reveal">
+          <img class="card-media" src="assets/img/WhatsApp%20Image%202026-12-19%20at%2000.57.15.jpeg" alt="Anggota UKM Filia of God berfoto bersama di ruangan berpanel kayu" loading="lazy" width="640" height="360">
+          <div class="card-body">
+            <h2>Kami membaca setiap pesan</h2>
+            <p>Tulis pertanyaan, pokok doa, atau saran untuk kegiatan UKM. Pengurus akan menanggapinya dalam beberapa hari kerja.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt" aria-labelledby="judul-riwayat">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="judul-riwayat">Riwayat pesan di perangkat ini</h2>
+          <p>Pesan yang kamu kirim tersimpan di browser ini saja.</p>
+        </div>
+        <ul class="history" id="riwayat-list"></ul>
+        <p id="riwayat-kosong" class="empty-state" hidden>Belum ada pesan. Pesan yang kamu kirim akan muncul di sini.</p>
+        <p style="margin-top: var(--s3)"><button class="btn btn-outline btn-small" type="button" id="hapus-riwayat">Hapus riwayat</button></p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="judul-tim">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="judul-tim">Profil tim</h2>
+          <p>Dua mahasiswa di balik website ini.</p>
+        </div>
+        <div class="grid grid-2" id="tim-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+  <script src="kontak.js"></script>
+</body>
+</html>
