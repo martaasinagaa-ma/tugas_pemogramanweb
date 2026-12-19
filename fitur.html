@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kuis Minat Pelayanan | UKM Filia of God</title>
+  <meta name="description" content="Jawab 5 pertanyaan singkat untuk mengetahui bidang pelayanan UKM Filia of God yang paling cocok denganmu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+  <header class="site-header" id="site-header"></header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <h1>Kuis Minat Pelayanan</h1>
+        <p>Jawab 5 pertanyaan singkat. Hasilnya tersimpan di perangkat ini dan tetap ada saat halaman dimuat ulang.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="judul-kuis">
+      <div class="container">
+        <h2 class="sr-only" id="judul-kuis">Pertanyaan kuis</h2>
+        <ol class="steps" style="list-style:none;padding:0" aria-label="Cara kerja kuis">
+          <li class="step reveal"><div class="step-num" aria-hidden="true">1</div><h3>Jawab 5 pertanyaan</h3><p>Pilih jawaban yang paling menggambarkan dirimu.</p></li>
+          <li class="step reveal"><div class="step-num" aria-hidden="true">2</div><h3>Lihat hasilnya</h3><p>Kamu mendapat bidang pelayanan dan program yang cocok.</p></li>
+          <li class="step reveal"><div class="step-num" aria-hidden="true">3</div><h3>Tersimpan otomatis</h3><p>Hasil tetap ada walau halaman dimuat ulang.</p></li>
+        </ol>
+        <form class="panel" id="kuis-form" novalidate>
+          <p class="hint" id="progress-label" role="status" aria-live="polite">Terjawab 0 dari 5</p>
+          <div class="progress" aria-hidden="true"><span id="progress-bar" style="width:0%"></span></div>
+          <div id="kuis-pertanyaan"></div>
+          <div class="actions">
+            <button class="btn" type="submit">Lihat hasil</button>
+            <button class="btn btn-outline" type="button" id="kuis-reset">Hapus riwayat</button>
+          </div>
+        </form>
+
+        <div id="kuis-hasil" aria-live="polite" style="margin-top: var(--s4)"></div>
+
+        <section aria-labelledby="judul-riwayat-kuis" style="margin-top: var(--s6)">
+          <h2 id="judul-riwayat-kuis">Riwayat hasil kuis</h2>
+          <ul class="history" id="kuis-riwayat"></ul>
+          <p class="empty-state" id="kuis-riwayat-kosong">Belum ada riwayat. Selesaikan kuis untuk melihat hasilmu di sini.</p>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+  <script src="fitur.js"></script>
+</body>
+</html>
