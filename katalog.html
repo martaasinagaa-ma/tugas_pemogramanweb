@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Katalog Program | UKM Filia of God</title>
+  <meta name="description" content="Daftar program kerja dan kegiatan UKM Filia of God. Cari berdasarkan kata kunci atau kategori.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+  <header class="site-header" id="site-header"></header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <h1>Katalog Program dan Kegiatan</h1>
+        <p>Temukan kegiatan yang cocok untukmu. Ketik kata kunci atau pilih kategori.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="judul-daftar">
+      <div class="container">
+        <h2 class="sr-only" id="judul-daftar">Daftar program</h2>
+
+        <form class="toolbar" id="filter-form" role="search" novalidate>
+          <div class="field">
+            <label for="cari">Cari program</label>
+            <input type="search" id="cari" name="cari" placeholder="Contoh: musik, doa, panti" autocomplete="off">
+          </div>
+          <div role="group" aria-labelledby="label-kategori">
+            <p class="hint" id="label-kategori" style="margin-bottom: var(--s1)">Kategori</p>
+            <div class="chips" id="chips"></div>
+          </div>
+        </form>
+
+        <p class="result-info" id="result-info" role="status" aria-live="polite"></p>
+
+        <div class="grid grid-3" id="katalog-grid"></div>
+
+        <div class="empty-state" id="empty-state" role="status" hidden>
+          <h3>Program tidak ditemukan</h3>
+          <p style="margin-inline: auto">Coba kata kunci lain atau pilih kategori "Semua".</p>
+          <button class="chip" type="button" id="reset-filter">Atur ulang pencarian</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+  <script src="katalog.js"></script>
+</body>
+</html>
