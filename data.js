@@ -60,7 +60,7 @@ const PROGRAM = [
   {
     id: 1,
     judul: "English Club (I Can Speak English)",
-    kategori: "Pengembangan Diri & Bahasa",
+    kategori: "Bahasa",
     ringkas: "Kelas latihan speaking bahasa Inggris gratis dan santai untuk seluruh mahasiswa.",
     deskripsi: "English Club merupakan program kelas bahasa Inggris gratis bagi mahasiswa IAKN Tarutung yang berfokus pada praktik berbicara (speaking), permainan interaktif, serta peningkatan rasa percaya diri berkomunikasi dalam bahasa Inggris tanpa takut salah.",
     jadwal: "Setiap Jumat / Sabtu, 14.00 - 17.00 WIB",
@@ -106,6 +106,23 @@ const PROGRAM = [
       "Membangun kedewasaan iman serta karakter Kristiani mahasiswa di lingkungan kampus",
       "Menyediakan ruang persekutuan, sharing, dan doa bersama yang saling menguatkan lintas program studi",
       "Menanamkan nilai kerendahan hati dan integritas sebagai dasar dalam pelayanan dan kehidupan sehari-hari"
+    ]
+  },
+   {
+    id: 4,
+    judul: "Fun Speaking & English Games",
+    kategori: "Bahasa",
+    ringkas: "Sesi permainan kosakata, storytelling, dan diskusi ringan dalam bahasa Inggris.",
+    deskripsi: "Program latihan bahasa Inggris berbasis permainan kelompok, bercerita (storytelling), dan simulasi percakapan sehari-hari untuk membantu mahasiswa memperkaya kosakata aktif serta terbiasa tampil berbicara di depan umum.",
+    jadwal: "Setiap Sabtu, 14.00 - 16.30 WIB",
+    lokasi: "Lingkungan Kampus IAKN Tarutung",
+    penanggungjawab: "Divisi Bahasa (English Club)",
+    foto: 3,
+    alt: "Anggota UKM Filia of God bermain games edukatif dalam sesi latihan bahasa Inggris",
+    tujuan: [
+      "Menambah penguasaan kosakata (vocabulary) dan pelafalan bahasa Inggris secara menyenangkan",
+      "Melatih kepercayaan diri mahasiswa tampil sebagai pembicara atau MC berbahasa Inggris",
+      "Membangun suasana belajar yang akrab antaranggota lintas program studi"
     ]
   },
 ];
