@@ -1,53 +1,99 @@
-<!DOCTYPE html>
-<html lang="id">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Galeri Kegiatan | UKM Filia of God</title>
-  <meta name="description" content="Galeri foto kegiatan UKM Filia of God lengkap dengan lokasi, tanggal, dan nama pemotret.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap">
-  <link rel="stylesheet" href="style.css">
-  <link rel="icon" type="image/png" href="assets/img/logo-fog.png">
-</head>
-<body>
-  <a class="skip-link" href="#main">Lewati ke konten utama</a>
-  <header class="site-header" id="site-header"></header>
+/* ==========================================================
+   UKM Filia of God - galeri.js
+   Render galeri dari GALERI (data.js) + lightbox Vanilla JS.
+   ========================================================== */
+(function () {
+  "use strict";
 
-  <main id="main">
-    <section class="page-head">
-      <div class="container">
-        <h1>Galeri Kegiatan</h1>
-        <p>Momen ibadah, latihan, dan pelayanan kami. Klik foto untuk memperbesar.</p>
-      </div>
-    </section>
+  const esc = FOG.escapeHtml;
+  const grid = document.getElementById("galeri-grid");
+  const box = document.getElementById("lightbox");
+  if (!grid || !box) return;
 
-    <section class="section" aria-labelledby="judul-galeri">
-      <div class="container">
-        <h2 class="sr-only" id="judul-galeri">Kumpulan foto</h2>
-        <div class="stats" id="galeri-stats"></div>
-        <div class="gallery-grid" id="galeri-grid"></div>
-      </div>
-    </section>
-  </main>
+  const img = document.getElementById("lb-img");
+  const cap = document.getElementById("lb-cap");
+  const btnClose = document.getElementById("lb-close");
+  const btnPrev = document.getElementById("lb-prev");
+  const btnNext = document.getElementById("lb-next");
+  let index = 0;
+  let lastFocus = null;
 
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto diperbesar">
-    <button class="lb-btn lb-close" id="lb-close" type="button" aria-label="Tutup tampilan foto">Tutup</button>
-    <figure>
-      <img id="lb-img" alt="" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="960" height="720">
-      <figcaption id="lb-cap"></figcaption>
-    </figure>
-    <div class="lightbox-controls">
-      <button class="lb-btn" id="lb-prev" type="button" aria-label="Foto sebelumnya">&larr; Sebelumnya</button>
-      <button class="lb-btn" id="lb-next" type="button" aria-label="Foto berikutnya">Berikutnya &rarr;</button>
-    </div>
-  </div>
+  grid.innerHTML = GALERI.map(function (g, i) {
+    return (
+      '<figure class="gallery-item reveal">' +
+      '<button class="gallery-btn" type="button" data-index="' + i + '" aria-label="Perbesar foto: ' + esc(g.judul) + '">' +
+      '<img src="' + imgSrc(g.foto) + '" alt="' + esc(g.alt) + '" loading="lazy" width="640" height="480" style="object-position:' + esc(g.pos) + '">' +
+      "</button>" +
+      "<figcaption><strong>" + esc(g.judul) + "</strong>" +
+      '<span class="meta" style="flex-direction:column">' +
+      "<span>" + FOG.icon("pin") + '<span class="sr-only">Lokasi: </span>' + esc(g.lokasi) + "</span>" +
+      "<span>" + FOG.icon("calendar") + '<span class="sr-only">Tanggal: </span>' + esc(g.tanggal) + "</span>" +
+      "<span>" + FOG.icon("camera") + "Foto oleh " + esc(g.pemotret) + "</span>" +
+      "</span></figcaption></figure>"
+    );
+  }).join("");
+  const statsHost = document.getElementById("galeri-stats");
+  if (statsHost) {
+    const unik = function (kunci) {
+      return GALERI.map(function (x) { return x[kunci]; }).filter(function (v, i, a) { return a.indexOf(v) === i; }).length;
+    };
+    statsHost.innerHTML = [
+      [GALERI.length, "Foto kegiatan"], [unik("lokasi"), "Lokasi berbeda"],
+      [unik("pemotret"), "Pemotret"], [unik("tanggal"), "Tanggal terdokumentasi"]
+    ].map(function (s) {
+      return '<div class="stat reveal"><strong>' + s[0] + "</strong><span>" + s[1] + "</span></div>";
+    }).join("");
+  }
+  FOG.observeReveal(grid);
+  FOG.observeReveal();
 
-  <footer class="site-footer" id="site-footer"></footer>
+  function show(i) {
+    index = (i + GALERI.length) % GALERI.length;
+    const g = GALERI[index];
+    img.src = imgSrc(g.foto);
+    img.alt = g.alt;
+    cap.innerHTML =
+      "<strong>" + esc(g.judul) + "</strong><br>" +
+      "Lokasi: " + esc(g.lokasi) + " | Tanggal: " + esc(g.tanggal) + " | Foto oleh " + esc(g.pemotret) +
+      "<br>Foto " + (index + 1) + " dari " + GALERI.length;
+  }
 
-  <script src="data.js"></script>
-  <script src="main.js"></script>
-  <script src="galeri.js"></script>
-</body>
-</html>
+  function open(i) {
+    lastFocus = document.activeElement;
+    show(i);
+    box.classList.add("open");
+    document.body.style.overflow = "hidden";
+    btnClose.focus();
+  }
+
+  function close() {
+    box.classList.remove("open");
+    document.body.style.overflow = "";
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+
+  grid.addEventListener("click", function (e) {
+    const btn = e.target.closest(".gallery-btn");
+    if (btn) open(Number(btn.getAttribute("data-index")));
+  });
+
+  btnClose.addEventListener("click", close);
+  btnPrev.addEventListener("click", function () { show(index - 1); });
+  btnNext.addEventListener("click", function () { show(index + 1); });
+  box.addEventListener("click", function (e) { if (e.target === box) close(); });
+
+  document.addEventListener("keydown", function (e) {
+    if (!box.classList.contains("open")) return;
+    if (e.key === "Escape") { close(); return; }
+    if (e.key === "ArrowLeft") { show(index - 1); return; }
+    if (e.key === "ArrowRight") { show(index + 1); return; }
+    if (e.key === "Tab") {
+      /* jebakan fokus di dalam lightbox */
+      const urutan = [btnClose, btnPrev, btnNext];
+      const pos = urutan.indexOf(document.activeElement);
+      e.preventDefault();
+      const next = e.shiftKey ? pos - 1 : pos + 1;
+      urutan[(next + urutan.length) % urutan.length].focus();
+    }
+  });
+})();
