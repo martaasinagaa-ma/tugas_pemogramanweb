@@ -111,7 +111,7 @@ const PROGRAM = [
 ];
 
 /* Id program unggulan untuk beranda (3 item) */
-const PROGRAM_UNGGULAN = [1, 4, 6];
+const PROGRAM_UNGGULAN = [1, 2, 3];
 
 /* Galeri: 8 foto (5 asli + 3 variasi dengan keterangan berbeda) */
 const GALERI = [
