@@ -25,15 +25,8 @@
     return '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' + (ICONS[name] || "") + "</svg>";
   }
 
-  /* ---------- Logo SVG buatan sendiri ---------- */
-  /* Dua lingkaran saling bertaut (filia = persahabatan) + salib kecil */
-  const LOGO =
-    '<svg viewBox="0 0 48 48" role="img" aria-label="Logo UKM Filia of God" focusable="false">' +
-    '<rect width="48" height="48" rx="12" style="fill:var(--primary)"/>' +
-    '<circle cx="19" cy="28" r="10" fill="none" style="stroke:var(--white)" stroke-width="2.5"/>' +
-    '<circle cx="29" cy="28" r="10" fill="none" style="stroke:var(--white)" stroke-width="2.5"/>' +
-    '<path d="M24 5v14M18 10h12" style="stroke:var(--white)" stroke-width="3" stroke-linecap="round"/>' +
-    "</svg>";
+  /* ---------- Logo resmi FOG (Filia of God) ---------- */
+  const LOGO = '<img src="assets/img/logo-fog.png" alt="Logo FOG Filia of God" class="logo-img">';
 
   /* ---------- Helper ---------- */
   function escapeHtml(str) {
