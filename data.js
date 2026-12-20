@@ -24,46 +24,46 @@ function imgSrc(index) {
 
 const SITE = {
   nama: "UKM Filia of God",
-  slogan: "Bersahabat dalam kasih, bertumbuh dalam iman.",
-  alamat: "Sekretariat UKM Filia of God, Gedung Kemahasiswaan Lt. 2, Kampus Utama",
-  email: "filiaofgod@kampus.ac.id",
-  wa: "0812-3456-7890"
+  slogan: "Bersahabat dalam kasih, berkembang dalam hal berbahasa inggris.",
+  alamat: "Sekretariat UKM Filia of God, Gedung Kemahasiswaan teologi Lt. 2, Kampus dua IAKN Tarutung",
+  instagram: "filiaofgod_",
+  wa: "082259318543"
 };
 
-const KATEGORI = ["Ibadah", "Sosial", "Pelatihan", "Musik"];
+const KATEGORI = ["Ibadah", "english club", "soft skill", "spiritual development"];
 
 const PILAR = [
   {
     ikon: "heart",
-    judul: "Kasih persahabatan",
+    judul: "Kasih persaudaraan,learning english together",
     teks: "Filia berarti kasih persaudaraan. Setiap mahasiswa disambut sebagai sahabat, apa pun latar belakangnya."
   },
   {
     ikon: "book",
-    judul: "Bertumbuh dalam iman",
-    teks: "Ibadah, doa, dan pendalaman Alkitab rutin membantu anggota tetap kuat di tengah kesibukan kuliah."
+    judul: "Bertumbuh dalam iman dan berkembang dalam bidang bahasa inggris",
+    teks: "Ibadah,belajar, dan berlatih public speaking,soft skill dan spiritual development membantu anggota tetap berkembang di tengah kesibukan kuliah."
   },
   {
     ikon: "hands",
-    judul: "Melayani sesama",
-    teks: "Pelayanan musik, bakti sosial, dan kegiatan kampus menjadi tempat iman diwujudkan lewat tindakan."
+    judul: "Melayani sesama untuk berkembang",
+    teks: "mengembangkan soft skill, spiritual development, dan kegiatan english club menjadi tempat mental dan pengembangan diri diwujudkan lewat tindakan."
   }
 ];
 
-/* Program kerja / pelayanan (8 item) */
+/* Program kerja / pelayanan pengembangan diri (8 item) */
 const PROGRAM = [
   {
     id: 1,
-    judul: "Ibadah Raya Mingguan",
-    kategori: "Ibadah",
-    ringkas: "Ibadah bersama setiap pekan dengan pujian, firman, dan doa untuk seluruh mahasiswa.",
-    deskripsi: "Ibadah Raya adalah pertemuan utama UKM. Kami memulai dengan pujian dan penyembahan, dilanjutkan khotbah singkat yang relevan dengan kehidupan mahasiswa, lalu doa bersama. Setelah ibadah, anggota baru diajak berkenalan sambil menikmati makanan ringan.",
-    jadwal: "Setiap Jumat, 16.00 - 17.30 WIB",
-    lokasi: "Aula Kemahasiswaan",
-    penanggungjawab: "Divisi Ibadah",
+    judul: "English Club(I Can Speak English)",
+    kategori: "Pengembangan Diri & Bahasa",
+    ringkas: "Kelas Latihan speaking bahasa Inggris gratis dan santai untuk seluruh mahasiswa.",
+    deskripsi: "English Club merupakan program kelas bahasa inggris gratis bagi mahasiswa IAKN Tarutung yang berfokus pada praktik berbicara (speaking), permainan interaktif,serta peningkatan rasa percaya diri berkomunikasi dalam bahasa Inggris tanpa takut salah.",
+    jadwal: "Setiap Jumat / Sabtu, 14.00 - 16.00 WIB",
+    lokasi: "Lingkungan kampus IAKN Tarutung",
+    penanggungjawab: "Divisi Pengembangan Diri & Bahasa",
     foto: 0,
-    alt: "Anggota UKM Filia of God mengikuti ibadah bersama di dalam ruangan",
-    tujuan: ["Membangun kebiasaan beribadah bersama", "Mempertemukan mahasiswa lintas jurusan", "Menyambut anggota baru"]
+    alt: "Mahasiswa anggota UKM Filia of God mengikuti sesi latihan berbicara di kelas English Club",
+    tujuan: ["Melatih keberanian dan kelancaran mahasiswa berbicara bahasa Inggris secara aktif","Menyediakan wadah belajar bahasa asing yang santai,suportif,dan gratis bagi mahasiswa lintas prodi","Mempersiapkan mahasiswa menghadapi kegiatan akademik maupun seminar internasional kampus"]
   },
   {
     id: 2,
