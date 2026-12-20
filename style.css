@@ -159,8 +159,10 @@ ul { padding-left: var(--s3); margin: 0 0 var(--s2); }
   color: var(--primary);
   text-decoration: none;
 }
-.brand svg { width: 40px; height: 40px; flex: none; }
+.brand .logo-img { flex: none; }
 .brand:hover { color: var(--primary); }
+.logo-img { height: 44px; width: auto; max-width: none; object-fit: contain; display: block; }
+@media (max-width: 480px) { .logo-img { height: 36px; } }
 
 .nav-toggle {
   display: inline-flex;
@@ -531,7 +533,7 @@ blockquote footer { font-family: var(--font-body); font-size: 1rem; color: var(-
 .footer-grid { display: grid; gap: var(--s4); }
 @media (min-width: 768px) { .footer-grid { grid-template-columns: 2fr 1fr 2fr; } }
 .footer-brand { display: flex; align-items: center; gap: var(--s1); font-family: var(--font-head); font-weight: 700; font-size: 1.25rem; margin-bottom: var(--s2); }
-.footer-brand svg { width: 40px; height: 40px; }
+.footer-brand .logo-img { border-radius: 8px; }
 .copyright { margin: var(--s4) 0 0; padding-top: var(--s2); border-top: 1px solid color-mix(in srgb, var(--white) 30%, transparent); font-size: 0.9375rem; max-width: none; }
 
 /* ---------- Animasi ---------- */
