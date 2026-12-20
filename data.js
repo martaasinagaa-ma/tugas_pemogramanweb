@@ -125,6 +125,40 @@ const PROGRAM = [
       "Membangun suasana belajar yang akrab antaranggota lintas program studi"
     ]
   },
+   {
+    id: 5,
+    judul: "Pelayanan Anak & Pendampingan PAUD",
+    kategori: "Pelayanan",
+    ringkas: "Aksi pelayanan kasih dan edukasi kreatif bersama anak-anak lintas program studi.",
+    deskripsi: "Program pelayanan nyata mahasiswa Filia of God bersama mahasiswa Pendidikan PAUD dan lintas program studi dalam mendampingi kegiatan belajar kreatif, bercerita, serta berbagi kasih dengan anak-anak di lingkungan kampus dan sekitar Tarutung.",
+    jadwal: "Berkala / Menyesuaikan Jadwal Pelayanan",
+    lokasi: "PAUD & Lingkungan Sekitar Tarutung",
+    penanggungjawab: "Divisi Pelayanan & Aksi Sosial",
+    foto: 4,
+    alt: "Anggota UKM Filia of God melaksanakan kegiatan pelayanan edukasi bersama anak-anak",
+    tujuan: [
+      "Mewujudkan nilai kasih dan kepedulian sosial mahasiswa secara nyata di tengah masyarakat",
+      "Mempererat kolaborasi pelayanan antaranggota lintas program studi di IAKN Tarutung",
+      "Melatih kepekaan sosial serta keterampilan mendampingi anak-anak dengan kreatif"
+    ]
+  },
+  {
+    id: 6,
+    judul: "Kepanitiaan & Pelayanan Acara Kampus",
+    kategori: "Pelayanan",
+    ringkas: "Kontribusi aktif anggota sebagai panitia dan tim pendukung kegiatan akademik maupun rohani kampus.",
+    deskripsi: "Pelibatan aktif anggota Filia of God dalam mendukung penyelenggaraan seminar nasional maupun internasional (seperti Faith, Technology, and Humanity), ibadah raya, serta kegiatan mahasiswa di lingkungan IAKN Tarutung.",
+    jadwal: "Insidentil (Sesuai Agenda Kampus)",
+    lokasi: "Auditorium & Lingkungan Kampus IAKN Tarutung",
+    penanggungjawab: "Pengurus Inti & Divisi Pelayanan",
+    foto: 5,
+    alt: "Tim panitia UKM Filia of God bertugas dalam kegiatan seminar di kampus IAKN Tarutung",
+    tujuan: [
+      "Melatih tanggung jawab, manajemen acara, dan kerja sama tim dalam skala kegiatan kampus",
+      "Mendukung kelancaran acara akademik dan kerohanian di lingkungan IAKN Tarutung",
+      "Membangun jejaring positif antara mahasiswa, dosen, dan pembimbing rohani"
+    ]
+  },
 ];
 
 /* Id program unggulan untuk beranda (3 item) */
