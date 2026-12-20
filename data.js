@@ -54,7 +54,7 @@ const PILAR = [
 const PROGRAM = [
   {
     id: 1,
-    judul: "Ibadah Raya Mingguan",
+    judul: "Belajar English",
     kategori: "Ibadah",
     ringkas: "Ibadah bersama setiap pekan dengan pujian, firman, dan doa untuk seluruh mahasiswa.",
     deskripsi: "Ibadah Raya adalah pertemuan utama UKM. Kami memulai dengan pujian dan penyembahan, dilanjutkan khotbah singkat yang relevan dengan kehidupan mahasiswa, lalu doa bersama. Setelah ibadah, anggota baru diajak berkenalan sambil menikmati makanan ringan.",
