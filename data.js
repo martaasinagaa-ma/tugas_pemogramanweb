@@ -24,138 +24,90 @@ function imgSrc(index) {
 
 const SITE = {
   nama: "UKM Filia of God",
-  slogan: "Bersahabat dalam kasih, bertumbuh dalam iman.",
-  alamat: "Sekretariat UKM Filia of God, Gedung Kemahasiswaan Lt. 2, Kampus Utama",
+  slogan: "Bertumbuh dalam Iman,Berdaya dalam Potensi,Melayani dalam Kasih.",
+  alamat: "Sekretariat UKM Filia of God, Gedung Kemahasiswaan teologi Lt. 2, Kampus Utama",
   email: "filiaofgod@kampus.ac.id",
   wa: "0812-3456-7890"
 };
 
-const KATEGORI = ["Ibadah", "Sosial", "Pelatihan", "Musik"];
+const KATEGORI = ["Kerohanian", "Pengembangan Diri", "Bahasa", "Pelayanan"];
 
 const PILAR = [
   {
     ikon: "heart",
-    judul: "Kasih persahabatan",
-    teks: "Filia berarti kasih persaudaraan. Setiap mahasiswa disambut sebagai sahabat, apa pun latar belakangnya."
+    judul: "Kasih Persaudaraan",
+    teks: "Filia berarti kasih persaudaraan. Setiap mahasiswa IAKN Tarutung lintas program studi disambut sebagai sahabat untuk bertumbuh bersama."
   },
   {
     ikon: "book",
-    judul: "Bertumbuh dalam iman",
-    teks: "Ibadah, doa, dan pendalaman Alkitab rutin membantu anggota tetap kuat di tengah kesibukan kuliah."
+    judul: "Bertumbuh dalam Iman",
+    teks: "Spiritual Class, pendalaman firman, dan doa bersama membantu anggota tetap teguh dalam iman serta membentuk karakter rendah hati."
   },
   {
-    ikon: "hands",
-    judul: "Melayani sesama",
-    teks: "Pelayanan musik, bakti sosial, dan kegiatan kampus menjadi tempat iman diwujudkan lewat tindakan."
+    ikon: "star",
+    judul: "Pengembangan Diri & Bahasa",
+    teks: "Kelas gratis seperti I Can Speak English dan Mengenal Diri melatih keberanian berbicara bahasa asing, komunikasi, serta soft skill."
+  },
+  {
+    ikon: "users",
+    judul: "Aksi Nyata & Pelayanan",
+    teks: "Menggerakkan mahasiswa untuk melayani sesama secara nyata, mulai dari pelayanan PAUD hingga kepanitiaan kegiatan kampus."
   }
 ];
 
-/* Program kerja / pelayanan (8 item) */
+/* Program kerja / pelayanan (3 item) */
 const PROGRAM = [
   {
     id: 1,
-    judul: "Belajar English",
-    kategori: "Ibadah",
-    ringkas: "Ibadah bersama setiap pekan dengan pujian, firman, dan doa untuk seluruh mahasiswa.",
-    deskripsi: "Ibadah Raya adalah pertemuan utama UKM. Kami memulai dengan pujian dan penyembahan, dilanjutkan khotbah singkat yang relevan dengan kehidupan mahasiswa, lalu doa bersama. Setelah ibadah, anggota baru diajak berkenalan sambil menikmati makanan ringan.",
-    jadwal: "Setiap Jumat, 16.00 - 17.30 WIB",
-    lokasi: "Aula Kemahasiswaan",
-    penanggungjawab: "Divisi Ibadah",
+    judul: "English Club (I Can Speak English)",
+    kategori: "Pengembangan Diri & Bahasa",
+    ringkas: "Kelas latihan speaking bahasa Inggris gratis dan santai untuk seluruh mahasiswa.",
+    deskripsi: "English Club merupakan program kelas bahasa Inggris gratis bagi mahasiswa IAKN Tarutung yang berfokus pada praktik berbicara (speaking), permainan interaktif, serta peningkatan rasa percaya diri berkomunikasi dalam bahasa Inggris tanpa takut salah.",
+    jadwal: "Setiap Jumat / Sabtu, 14.00 - 17.00 WIB",
+    lokasi: "Lingkungan Kampus IAKN Tarutung",
+    penanggungjawab: "Divisi Pengembangan Diri & Bahasa",
     foto: 0,
-    alt: "Anggota UKM Filia of God mengikuti ibadah bersama di dalam ruangan",
-    tujuan: ["Membangun kebiasaan beribadah bersama", "Mempertemukan mahasiswa lintas jurusan", "Menyambut anggota baru"]
+    alt: "Mahasiswa anggota UKM Filia of God mengikuti sesi latihan berbicara di kelas English Club",
+    tujuan: [
+      "Melatih keberanian dan kelancaran mahasiswa berbicara bahasa Inggris secara aktif",
+      "Menyediakan wadah belajar bahasa asing yang santai, suportif, dan gratis bagi mahasiswa lintas prodi",
+      "Mempersiapkan mahasiswa menghadapi kegiatan akademik maupun seminar internasional kampus"
+    ]
   },
-  {
-    id: 2,
-    judul: "Persekutuan Doa Pagi",
-    kategori: "Ibadah",
-    ringkas: "Doa singkat sebelum kuliah, untuk memulai hari dengan tenang.",
-    deskripsi: "Selama 30 menit, anggota berkumpul untuk membaca satu perikop, berdoa bagi pergumulan masing-masing, dan mendoakan kampus. Suasananya santai dan terbuka bagi siapa saja yang ingin ikut.",
-    jadwal: "Selasa dan Kamis, 06.30 - 07.00 WIB",
-    lokasi: "Ruang Doa Gedung Kemahasiswaan",
-    penanggungjawab: "Divisi Ibadah",
-    foto: 1,
-    alt: "Sekelompok mahasiswa berkumpul untuk doa pagi bersama",
-    tujuan: ["Memulai hari dengan doa", "Saling menguatkan dalam pergumulan", "Mendoakan kampus dan dosen"]
+   {
+    id: 1,
+    judul: "English Club (I Can Speak English)",
+    kategori: "Pengembangan Diri & Bahasa",
+    ringkas: "Kelas latihan speaking bahasa Inggris gratis dan santai untuk seluruh mahasiswa.",
+    deskripsi: "English Club merupakan program kelas bahasa Inggris gratis bagi mahasiswa IAKN Tarutung yang berfokus pada praktik berbicara (speaking), permainan interaktif, serta peningkatan rasa percaya diri berkomunikasi dalam bahasa Inggris tanpa takut salah.",
+    jadwal: "Setiap Jumat / Sabtu, 14.00 - 17.00 WIB",
+    lokasi: "Lingkungan Kampus IAKN Tarutung",
+    penanggungjawab: "Divisi Pengembangan Diri & Bahasa",
+    foto: 0,
+    alt: "Mahasiswa anggota UKM Filia of God mengikuti sesi latihan berbicara di kelas English Club",
+    tujuan: [
+      "Melatih keberanian dan kelancaran mahasiswa berbicara bahasa Inggris secara aktif",
+      "Menyediakan wadah belajar bahasa asing yang santai, suportif, dan gratis bagi mahasiswa lintas prodi",
+      "Mempersiapkan mahasiswa menghadapi kegiatan akademik maupun seminar internasional kampus"
+    ]
   },
   {
     id: 3,
-    judul: "Kelompok Tumbuh Bersama",
-    kategori: "Pelatihan",
-    ringkas: "Kelompok kecil untuk belajar Alkitab dan berbagi hidup secara akrab.",
-    deskripsi: "Satu kelompok terdiri dari 6 sampai 8 mahasiswa dengan satu pendamping senior. Setiap pekan kelompok membahas satu topik Alkitab, berbagi cerita, dan saling mendoakan. Kelompok kecil membuat tiap anggota lebih mudah didengar.",
-    jadwal: "Setiap Rabu, 15.30 - 17.00 WIB",
-    lokasi: "Ruang Diskusi Perpustakaan",
-    penanggungjawab: "Divisi Pembinaan",
+    judul: "Spiritual Development (Spiritual Class)",
+    kategori: "Kerohanian",
+    ringkas: "Kelas pembinaan iman, diskusi rohani, dan doa bersama untuk pertumbuhan rohani mahasiswa.",
+    deskripsi: "Spiritual Development merupakan program pembinaan kerohanian bagi mahasiswa IAKN Tarutung melalui sesi diskusi firman, pendalaman karakter Kristiani (seperti kerendahan hati dan integritas), serta persekutuan doa bersama yang didampingi oleh pembimbing rohani dan alumni.",
+    jadwal: "Setiap Jumat / Sabtu, 14.00 - 17.00 WIB",
+    lokasi: "Lingkungan Kampus IAKN Tarutung",
+    penanggungjawab: "Divisi Kerohanian & Pembinaan Iman",
     foto: 2,
-    alt: "Mahasiswa duduk melingkar dalam diskusi kelompok kecil",
-    tujuan: ["Memahami Alkitab secara praktis", "Membangun persahabatan yang dalam", "Melatih kepemimpinan pendamping"]
+    alt: "Mahasiswa anggota UKM Filia of God mengikuti sesi Spiritual Class dan doa bersama",
+    tujuan: [
+      "Membangun kedewasaan iman serta karakter Kristiani mahasiswa di lingkungan kampus",
+      "Menyediakan ruang persekutuan, sharing, dan doa bersama yang saling menguatkan lintas program studi",
+      "Menanamkan nilai kerendahan hati dan integritas sebagai dasar dalam pelayanan dan kehidupan sehari-hari"
+    ]
   },
-  {
-    id: 4,
-    judul: "Pelatihan Musik dan Worship",
-    kategori: "Musik",
-    ringkas: "Belajar vokal, gitar, keyboard, dan drum untuk melayani dalam ibadah.",
-    deskripsi: "Pelatihan ini terbuka untuk pemula. Peserta belajar teknik dasar alat musik, kerja sama tim band, dan sikap hati dalam memimpin pujian. Di akhir pelatihan, peserta berkesempatan melayani dalam ibadah raya.",
-    jadwal: "Setiap Sabtu, 10.00 - 12.00 WIB",
-    lokasi: "Studio Musik Kampus",
-    penanggungjawab: "Divisi Musik",
-    foto: 3,
-    alt: "Anggota tim musik berlatih alat musik bersama di studio",
-    tujuan: ["Menambah pelayan musik baru", "Meningkatkan kualitas ibadah", "Menyalurkan bakat mahasiswa"]
-  },
-  {
-    id: 5,
-    judul: "Paduan Suara Filia Choir",
-    kategori: "Musik",
-    ringkas: "Paduan suara UKM yang tampil dalam ibadah dan acara natal kampus.",
-    deskripsi: "Filia Choir berlatih rutin dan tampil pada ibadah, perayaan Natal, dan undangan gereja mitra. Tidak ada seleksi khusus; yang dibutuhkan hanya komitmen hadir latihan dan kemauan belajar.",
-    jadwal: "Setiap Senin, 17.00 - 18.30 WIB",
-    lokasi: "Aula Kemahasiswaan",
-    penanggungjawab: "Divisi Musik",
-    foto: 4,
-    alt: "Paduan suara mahasiswa berdiri berbaris saat bernyanyi",
-    tujuan: ["Melayani lewat nyanyian", "Melatih harmoni dan disiplin", "Mengisi acara Natal kampus"]
-  },
-  {
-    id: 6,
-    judul: "Bakti Sosial Panti Asuhan",
-    kategori: "Sosial",
-    ringkas: "Kunjungan, bermain, dan berbagi kebutuhan pokok bersama anak-anak panti.",
-    deskripsi: "Setiap semester anggota mengumpulkan dana dan donasi barang, lalu mengunjungi panti asuhan mitra. Acara berisi permainan, belajar bersama, dan penyerahan bantuan. Anggota juga menjaga hubungan dengan panti di luar hari kunjungan.",
-    jadwal: "Satu kali per semester, hari Minggu",
-    lokasi: "Panti Asuhan mitra (diumumkan sebelum acara)",
-    penanggungjawab: "Divisi Sosial",
-    foto: 1,
-    alt: "Mahasiswa dan anak-anak panti asuhan berfoto bersama setelah kegiatan",
-    tujuan: ["Berbagi dengan yang membutuhkan", "Menumbuhkan kepedulian anggota", "Menjalin hubungan jangka panjang dengan panti"]
-  },
-  {
-    id: 7,
-    judul: "Retret dan Camp Tahunan",
-    kategori: "Pelatihan",
-    ringkas: "Tiga hari di luar kota untuk istirahat, belajar, dan mengenal satu sama lain.",
-    deskripsi: "Retret diadakan setiap awal tahun ajaran. Isi acaranya sesi firman, permainan tim, malam api unggun, dan waktu pribadi untuk berdoa. Peserta membayar iuran terjangkau dan ada subsidi bagi yang membutuhkan.",
-    jadwal: "Satu kali per tahun, 3 hari 2 malam",
-    lokasi: "Villa pegunungan (ditentukan panitia)",
-    penanggungjawab: "Panitia Retret",
-    foto: 2,
-    alt: "Peserta retret berkumpul di area terbuka saat kegiatan kelompok",
-    tujuan: ["Memperdalam iman dan persahabatan", "Menyambut angkatan baru", "Menyusun arah kegiatan setahun"]
-  },
-  {
-    id: 8,
-    judul: "Dapur Berbagi",
-    kategori: "Sosial",
-    ringkas: "Membagikan makanan gratis untuk mahasiswa dan warga sekitar kampus.",
-    deskripsi: "Anggota memasak dan mengemas makanan sederhana, lalu membagikannya di sekitar kampus. Kegiatan ini terbuka untuk siapa saja, tanpa memandang agama, dan dibiayai dari kas UKM serta donasi sukarela.",
-    jadwal: "Dua kali per bulan, Jumat, 11.00 - 13.00 WIB",
-    lokasi: "Halaman Gedung Kemahasiswaan",
-    penanggungjawab: "Divisi Sosial",
-    foto: 0,
-    alt: "Anggota UKM membagikan paket makanan kepada warga di halaman kampus",
-    tujuan: ["Meringankan beban mahasiswa perantau", "Melayani warga sekitar", "Melatih kerja tim dan kebersihan pangan"]
-  }
 ];
 
 /* Id program unggulan untuk beranda (3 item) */
