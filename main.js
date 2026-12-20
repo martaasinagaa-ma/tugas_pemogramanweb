@@ -1,13 +1,7 @@
-/* ==========================================================
-   UKM Filia of God - main.js
-   Dimuat di semua halaman SETELAH data.js.
-   Tugas: header & footer identik, menu aktif, hamburger,
-   scroll reveal, dan helper bersama (window.FOG).
-   ========================================================== */
+
 (function () {
   "use strict";
 
-  /* ---------- Ikon SVG inline (gaya konsisten) ---------- */
   const ICONS = {
     heart: '<path d="M12 20s-7-4.4-9-9.2C1.6 7.3 3.8 4 7 4c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.2 0 5.4 3.3 4 6.8C19 15.6 12 20 12 20z"/>',
     book: '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5z"/><path d="M4 19a2 2 0 0 1 2-2h13"/>',
@@ -25,10 +19,8 @@
     return '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' + (ICONS[name] || "") + "</svg>";
   }
 
-  /* ---------- Logo resmi FOG (Filia of God) ---------- */
   const LOGO = '<img src="assets/img/logo-fog.png" alt="Logo FOG Filia of God" class="logo-img">';
 
-  /* ---------- Helper ---------- */
   function escapeHtml(str) {
     return String(str).replace(/[&<>"']/g, function (c) {
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
@@ -49,7 +41,6 @@
     );
   }
 
-  /* ---------- Header & footer (identik di 7 halaman) ---------- */
   const NAV = [
     { href: "index.html", label: "Beranda" },
     { href: "tentang.html", label: "Tentang" },
@@ -108,7 +99,6 @@
       "</div>";
   }
 
-  /* ---------- Hamburger menu ---------- */
   function initHamburger(host) {
     const btn = host.querySelector(".nav-toggle");
     const nav = host.querySelector(".site-nav");
@@ -144,7 +134,6 @@
     });
   }
 
-  /* ---------- Scroll reveal (IntersectionObserver) ---------- */
   let observer = null;
 
   function observeReveal(root) {
@@ -168,7 +157,6 @@
     items.forEach(function (el) { observer.observe(el); });
   }
 
-  /* ---------- Inisialisasi ---------- */
   /* Skrip dimuat di akhir <body>, jadi elemen header/footer sudah ada.
      Dirender langsung agar tidak terjadi layout shift. */
   renderHeader();
