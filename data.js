@@ -74,21 +74,21 @@ const PROGRAM = [
       "Mempersiapkan mahasiswa menghadapi kegiatan akademik maupun seminar internasional kampus"
     ]
   },
-   {
-    id: 1,
-    judul: "English Club (I Can Speak English)",
-    kategori: "Pengembangan Diri & Bahasa",
-    ringkas: "Kelas latihan speaking bahasa Inggris gratis dan santai untuk seluruh mahasiswa.",
-    deskripsi: "English Club merupakan program kelas bahasa Inggris gratis bagi mahasiswa IAKN Tarutung yang berfokus pada praktik berbicara (speaking), permainan interaktif, serta peningkatan rasa percaya diri berkomunikasi dalam bahasa Inggris tanpa takut salah.",
+  {
+    id: 2,
+    judul: "Kelas Soft Skill & Pengembangan Diri",
+    kategori: "Pengembangan Diri",
+    ringkas: "Pelatihan pengenalan potensi diri, komunikasi, dan kepemimpinan untuk seluruh mahasiswa.",
+    deskripsi: "Kelas Soft Skill merupakan program pembinaan karakter dan keterampilan non-teknis bagi mahasiswa IAKN Tarutung yang mencakup pengenalan potensi diri (self-awareness), komunikasi efektif, kerja sama tim, dan kepemimpinan yang beretika.",
     jadwal: "Setiap Jumat / Sabtu, 14.00 - 17.00 WIB",
     lokasi: "Lingkungan Kampus IAKN Tarutung",
-    penanggungjawab: "Divisi Pengembangan Diri & Bahasa",
-    foto: 0,
-    alt: "Mahasiswa anggota UKM Filia of God mengikuti sesi latihan berbicara di kelas English Club",
+    penanggungjawab: "Divisi Pengembangan Diri & Kaderisasi",
+    foto: 1,
+    alt: "Mahasiswa anggota UKM Filia of God berdiskusi dalam sesi pelatihan soft skill dan pengembangan diri",
     tujuan: [
-      "Melatih keberanian dan kelancaran mahasiswa berbicara bahasa Inggris secara aktif",
-      "Menyediakan wadah belajar bahasa asing yang santai, suportif, dan gratis bagi mahasiswa lintas prodi",
-      "Mempersiapkan mahasiswa menghadapi kegiatan akademik maupun seminar internasional kampus"
+      "Membantu mahasiswa mengenali potensi, karakter, serta nilai diri secara mendalam",
+      "Melatih kemampuan komunikasi interpersonal, kerja sama tim, dan kepemimpinan",
+      "Membekali mahasiswa dengan kesiapan mental dan karakter sebelum terjun ke dunia kerja dan pelayanan"
     ]
   },
   {
