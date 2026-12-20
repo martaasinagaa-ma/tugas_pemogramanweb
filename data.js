@@ -1,148 +1,99 @@
-/* ==========================================================
-   UKM Filia of God - data.js
-   Sumber data tunggal untuk: beranda, katalog, detail, galeri,
-   fitur, dan kontak. Dimuat SEBELUM main.js.
-   CATATAN: nama, tanggal, lokasi, dan jadwal di bawah adalah
-   contoh isian. Ganti dengan data asli UKM Anda.
-   ========================================================== */
-
-const IMG_DIR = "assets/img/";
-
-/* 5 foto asli dari ZIP */
-const FOTO = [
-  "WhatsApp Image 2026-12-19 at 00.57.14.jpeg",
-  "WhatsApp Image 2026-12-19 at 00.57.15.jpeg",
-  "WhatsApp Image 2026-12-19 at 00.57.16.jpeg",
-  "WhatsApp Image 2026-12-19 at 00.57.16 (1).jpeg",
-  "WhatsApp Image 2026-12-19 at 00.57.16 (2).jpeg"
-];
-
-/* Ubah nama file menjadi URL aman (spasi dan tanda kurung) */
-function imgSrc(index) {
-  return IMG_DIR + encodeURIComponent(FOTO[index % FOTO.length]);
-}
-
-const SITE = {
-  nama: "UKM Filia of God",
-  slogan: "Bersahabat dalam kasih, berkembang dalam hal berbahasa inggris.",
-  alamat: "Sekretariat UKM Filia of God, Gedung Kemahasiswaan teologi Lt. 2, Kampus dua IAKN Tarutung",
-  instagram: "filiaofgod_",
-  wa: "082259318543"
-};
-
-const KATEGORI = ["Ibadah", "english club", "soft skill", "spiritual development"];
-
-const PILAR = [
-  {
-    ikon: "heart",
-    judul: "Kasih persaudaraan,learning english together",
-    teks: "Filia berarti kasih persaudaraan. Setiap mahasiswa disambut sebagai sahabat, apa pun latar belakangnya."
-  },
-  {
-    ikon: "book",
-    judul: "Bertumbuh dalam iman dan berkembang dalam bidang bahasa inggris",
-    teks: "Ibadah,belajar, dan berlatih public speaking,soft skill dan spiritual development membantu anggota tetap berkembang di tengah kesibukan kuliah."
-  },
-  {
-    ikon: "hands",
-    judul: "Melayani sesama untuk berkembang",
-    teks: "mengembangkan soft skill, spiritual development, dan kegiatan english club menjadi tempat mental dan pengembangan diri diwujudkan lewat tindakan."
-  }
-];
-
-/* Program kerja / pelayanan pengembangan diri (8 item) */
-const PROGRAM = [
-  {
-    id: 1,
-    judul: "English Club(I Can Speak English)",
-    kategori: "Pengembangan Diri & Bahasa",
-    ringkas: "Kelas Latihan speaking bahasa Inggris gratis dan santai untuk seluruh mahasiswa.",
-    deskripsi: "English Club merupakan program kelas bahasa inggris gratis bagi mahasiswa IAKN Tarutung yang berfokus pada praktik berbicara (speaking), permainan interaktif,serta peningkatan rasa percaya diri berkomunikasi dalam bahasa Inggris tanpa takut salah.",
-    jadwal: "Setiap Jumat / Sabtu, 14.00 - 16.00 WIB",
-    lokasi: "Lingkungan kampus IAKN Tarutung",
-    penanggungjawab: "Divisi Pengembangan Diri & Bahasa",
-    foto: 0,
-    alt: "Mahasiswa anggota UKM Filia of God mengikuti sesi latihan berbicara di kelas English Club",
-    tujuan: ["Melatih keberanian dan kelancaran mahasiswa berbicara bahasa Inggris secara aktif","Menyediakan wadah belajar bahasa asing yang santai,suportif,dan gratis bagi mahasiswa lintas prodi","Mempersiapkan mahasiswa menghadapi kegiatan akademik maupun seminar internasional kampus"]
-  },
-  {
-    id: 2,
-    judul: "Kelas Soft Skill",
-    kategori: "Pengembangan Diri",
-    ringkas: "Pelatihan pengenalan potensi diri, komunikasi, dan kepemimpinan untuk seluruh mahasiswa.",
-    deskripsi: "Kelas Soft Skill merupakan program pembinaan karakter dan keterampilan non-teknis bagi mahasiswa IAKN Tarutung yang mencakup pengenalan potensi diri (self-awareness), komunikasi efektif, kerja sama tim, dan kepemimpinan yang beretika.",
-    jadwal: "Setiap Jumat / Sabtu, 14.00 - 17.00 WIB",
-    lokasi: "Lingkungan Kampus IAKN Tarutung",
-    penanggungjawab: "Divisi Pengembangan Diri dan Kaderisasi",
-    foto: 1,
-    alt: "Mahasiswa anggota UKM Filia of God berdiskusi dalam sesi pelatihan soft skill dan pengembangan diri",
-    tujuan: [
-       ""Membantu mahasiswa mengenali potensi, karakter, serta nilai diri secara mendalam",
-      "Melatih kemampuan komunikasi interpersonal, kerja sama tim, dan kepemimpinan",
-      "Membekali mahasiswa dengan kesiapan mental dan karakter sebelum terjun ke dunia kerja dan pelayanan"
-    ]
-  },
-  {
-    id: 3,
-    judul: "Spiritual Development (Spiritual Class)",
-    kategori: "Kerohanian",
-    ringkas: "Kelas pembinaan iman, diskusi rohani, dan doa bersama untuk pertumbuhan rohani mahasiswa.",
-    deskripsi: "Spiritual Development merupakan program pembinaan kerohanian bagi mahasiswa IAKN Tarutung melalui sesi diskusi firman, pendalaman karakter Kristiani (seperti kerendahan hati dan integritas), serta persekutuan doa bersama yang didampingi oleh pembimbing rohani dan alumni.",
-    jadwal: "Setiap Jumat / Sabtu, 14.00 - 17.00 WIB",
-    lokasi: "Lingkungan Kampus IAKN Tarutung",
-    penanggungjawab: "Divisi Kerohanian & Pembinaan Iman",
-    foto: 2,
-    alt: "Mahasiswa anggota UKM Filia of God mengikuti sesi Spiritual Class dan doa bersama",
-    tujuan: [
-      "Membangun kedewasaan iman serta karakter Kristiani mahasiswa di lingkungan kampus",
-      "Menyediakan ruang persekutuan, sharing, dan doa bersama yang saling menguatkan lintas program studi",
-      "Menanamkan nilai kerendahan hati dan integritas sebagai dasar dalam pelayanan dan kehidupan sehari-hari"
-    ]
-  },
-];
-
-/* Id program unggulan untuk beranda (3 item) */
-const PROGRAM_UNGGULAN = [1, 4, 6];
-
-/* Galeri: 8 foto (5 asli + 3 variasi dengan keterangan berbeda) */
-const GALERI = [
-  { foto: 0, pos: "center", judul: "Diskusi kelompok di perpustakaan", lokasi: "Ruang Diskusi Perpustakaan", tanggal: "23 September 2026", pemotret: "Nama Anggota 1" },
-  { foto: 1, pos: "center", judul: "Foto bersama pengurus dan anggota", lokasi: "Ruang Sekretariat", tanggal: "12 September 2026", pemotret: "Nama Anggota 2" },
-  { foto: 2, pos: "center", judul: "Kebersamaan anggota di halaman kampus", lokasi: "Halaman Gedung Kemahasiswaan", tanggal: "5 September 2026", pemotret: "Nama Anggota 1" },
-  { foto: 3, pos: "center", judul: "Foto angkatan di tangga taman", lokasi: "Taman Kampus", tanggal: "3 Oktober 2026", pemotret: "Nama Anggota 2" },
-  { foto: 4, pos: "center", judul: "Kegiatan bersama di ruang kelas", lokasi: "Ruang Kelas Kampus", tanggal: "9 November 2026", pemotret: "Nama Anggota 1" },
-  { foto: 0, pos: "left center", judul: "Belajar Alkitab dalam kelompok kecil", lokasi: "Ruang Diskusi Perpustakaan", tanggal: "30 September 2026", pemotret: "Nama Anggota 2" },
-  { foto: 2, pos: "right center", judul: "Kebersamaan saat retret awal tahun ajaran", lokasi: "Villa pegunungan", tanggal: "14 Agustus 2026", pemotret: "Nama Anggota 1" },
-  { foto: 3, pos: "top center", judul: "Foto bersama setelah pelayanan", lokasi: "Taman Kampus", tanggal: "15 Desember 2026", pemotret: "Nama Anggota 2" }
-];
-
-/* Teks alt per foto (sesuai isi foto asli). Ubah di sini bila perlu. */
-const ALT_FOTO = [
-  "Sekelompok mahasiswa berdiskusi mengelilingi meja di ruang perpustakaan",
-  "Anggota UKM berfoto bersama di ruangan berpanel kayu",
-  "Foto selfie anggota UKM bersama teman-teman di area luar ruangan",
-  "Anggota UKM berfoto bersama di tangga taman kampus",
-  "Anggota UKM berkegiatan bersama di ruang kelas berdekorasi warna-warni"
-];
-PROGRAM.forEach(function (p) { p.alt = ALT_FOTO[p.foto] + " (foto program " + p.judul + ")"; });
-GALERI.forEach(function (g) { g.alt = ALT_FOTO[g.foto] + " (" + g.judul + ")"; });
-
-/* Profil tim (2 anggota) - ganti dengan data asli */
-const TIM = [
-  { nama: "Nama Anggota 1", nim: "00000000001", bagian: "Beranda, Tentang, Galeri, dan CSS utama", github: "https://github.com/username-anggota-1/filia-of-god" },
-  { nama: "Nama Anggota 2", nim: "00000000002", bagian: "Katalog, Detail, Fitur, dan Kontak", github: "https://github.com/username-anggota-2/filia-of-god" }
-];
-
-/* ---------- Helper data ---------- */
-function getProgramById(id) {
-  return PROGRAM.find(function (p) { return p.id === Number(id); }) || null;
-}
-
-/* Program terkait: kategori sama dulu, lalu diisi dari program lain */
-function getRelated(id, max) {
-  const current = getProgramById(id);
-  if (!current) return [];
-  const sama = PROGRAM.filter(function (p) { return p.id !== current.id && p.kategori === current.kategori; });
-  const lain = PROGRAM.filter(function (p) { return p.id !== current.id && p.kategori !== current.kategori; });
-  return sama.concat(lain).slice(0, max || 3);
-}
+2026-12-14  9:17:15 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 18120
+2026-12-14  9:17:15 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-12-14  9:17:15 0 [Note] InnoDB: Uses event mutexes
+2026-12-14  9:17:15 0 [Note] InnoDB: Compressed tables use zlib 1.3
+2026-12-14  9:17:15 0 [Note] InnoDB: Number of pools: 1
+2026-12-14  9:17:15 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-12-14  9:17:15 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M
+2026-12-14  9:17:15 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-14  9:17:15 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=300288
+2026-12-14  9:17:15 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-12-14  9:17:15 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-12-14  9:17:15 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-12-14  9:17:15 0 [Note] InnoDB: Setting file 'C:\xampp destop\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-12-14  9:17:15 0 [Note] InnoDB: File 'C:\xampp destop\mysql\data\ibtmp1' size is now 12 MB.
+2026-12-14  9:17:15 0 [Note] InnoDB: Waiting for purge to start
+2026-12-14  9:17:15 0 [Note] InnoDB: 10.4.32 started; log sequence number 300297; transaction id 170
+2026-12-14  9:17:15 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp destop\mysql\data\ib_buffer_pool
+2026-12-14  9:17:15 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-14  9:17:15 0 [Note] InnoDB: Buffer pool(s) load completed at 261214  9:17:15
+2026-12-14  9:17:15 0 [Note] Server socket created on IP: '::'.
+2026-12-14  9:17:18 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 19996
+2026-12-14  9:17:18 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-12-14  9:17:18 0 [Note] InnoDB: Uses event mutexes
+2026-12-14  9:17:18 0 [Note] InnoDB: Compressed tables use zlib 1.3
+2026-12-14  9:17:18 0 [Note] InnoDB: Number of pools: 1
+2026-12-14  9:17:18 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-12-14  9:17:18 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M
+2026-12-14  9:17:18 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-14  9:17:18 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=300288
+2026-12-14  9:17:18 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-12-14  9:17:18 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-12-14  9:17:18 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-12-14  9:17:18 0 [Note] InnoDB: Setting file 'C:\xampp destop\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-12-14  9:17:18 0 [Note] InnoDB: File 'C:\xampp destop\mysql\data\ibtmp1' size is now 12 MB.
+2026-12-14  9:17:18 0 [Note] InnoDB: Waiting for purge to start
+2026-12-14  9:17:18 0 [Note] InnoDB: 10.4.32 started; log sequence number 300297; transaction id 170
+2026-12-14  9:17:18 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp destop\mysql\data\ib_buffer_pool
+2026-12-14  9:17:18 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-14  9:17:18 0 [Note] Server socket created on IP: '::'.
+2026-12-15 19:12:35 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 6928
+2026-12-15 19:12:35 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-12-15 19:12:35 0 [Note] InnoDB: Uses event mutexes
+2026-12-15 19:12:35 0 [Note] InnoDB: Compressed tables use zlib 1.3
+2026-12-15 19:12:35 0 [Note] InnoDB: Number of pools: 1
+2026-12-15 19:12:35 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-12-15 19:12:35 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M
+2026-12-15 19:12:35 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-15 19:12:35 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=300306
+2026-12-15 19:12:35 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-12-15 19:12:35 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-12-15 19:12:35 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-12-15 19:12:35 0 [Note] InnoDB: Setting file 'C:\xampp destop\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-12-15 19:12:35 0 [Note] InnoDB: File 'C:\xampp destop\mysql\data\ibtmp1' size is now 12 MB.
+2026-12-15 19:12:35 0 [Note] InnoDB: Waiting for purge to start
+2026-12-15 19:12:35 0 [Note] InnoDB: 10.4.32 started; log sequence number 300315; transaction id 170
+2026-12-15 19:12:35 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp destop\mysql\data\ib_buffer_pool
+2026-12-15 19:12:35 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-15 19:12:35 0 [Note] InnoDB: Buffer pool(s) load completed at 261215 19:12:35
+2026-12-15 19:12:35 0 [Note] Server socket created on IP: '::'.
+2026-12-18 10:45:34 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 16276
+2026-12-18 10:45:34 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-12-18 10:45:34 0 [Note] InnoDB: Uses event mutexes
+2026-12-18 10:45:34 0 [Note] InnoDB: Compressed tables use zlib 1.3
+2026-12-18 10:45:34 0 [Note] InnoDB: Number of pools: 1
+2026-12-18 10:45:34 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-12-18 10:45:34 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M
+2026-12-18 10:45:34 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-18 10:45:34 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=300324
+2026-12-18 10:45:34 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-12-18 10:45:34 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-12-18 10:45:34 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-12-18 10:45:34 0 [Note] InnoDB: Setting file 'C:\xampp destop\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-12-18 10:45:34 0 [Note] InnoDB: File 'C:\xampp destop\mysql\data\ibtmp1' size is now 12 MB.
+2026-12-18 10:45:34 0 [Note] InnoDB: Waiting for purge to start
+2026-12-18 10:45:35 0 [Note] InnoDB: 10.4.32 started; log sequence number 300333; transaction id 170
+2026-12-18 10:45:35 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp destop\mysql\data\ib_buffer_pool
+2026-12-18 10:45:35 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-18 10:45:35 0 [Note] InnoDB: Buffer pool(s) load completed at 261218 10:45:35
+2026-12-18 10:45:35 0 [Note] Server socket created on IP: '::'.
+2026-12-18 12:55:17 0 [Note] Starting MariaDB 10.4.32-MariaDB source revision c4143f909528e3fab0677a28631d10389354c491 as process 16060
+2026-12-18 12:55:17 0 [Note] InnoDB: Mutexes and rw_locks use Windows interlocked functions
+2026-12-18 12:55:17 0 [Note] InnoDB: Uses event mutexes
+2026-12-18 12:55:17 0 [Note] InnoDB: Compressed tables use zlib 1.3
+2026-12-18 12:55:17 0 [Note] InnoDB: Number of pools: 1
+2026-12-18 12:55:17 0 [Note] InnoDB: Using SSE2 crc32 instructions
+2026-12-18 12:55:17 0 [Note] InnoDB: Initializing buffer pool, total size = 16M, instances = 1, chunk size = 16M
+2026-12-18 12:55:17 0 [Note] InnoDB: Completed initialization of buffer pool
+2026-12-18 12:55:17 0 [Note] InnoDB: Starting crash recovery from checkpoint LSN=300324
+2026-12-18 12:55:17 0 [Note] InnoDB: 128 out of 128 rollback segments are active.
+2026-12-18 12:55:17 0 [Note] InnoDB: Removed temporary tablespace data file: "ibtmp1"
+2026-12-18 12:55:17 0 [Note] InnoDB: Creating shared tablespace for temporary tables
+2026-12-18 12:55:17 0 [Note] InnoDB: Setting file 'C:\xampp destop\mysql\data\ibtmp1' size to 12 MB. Physically writing the file full; Please wait ...
+2026-12-18 12:55:17 0 [Note] InnoDB: File 'C:\xampp destop\mysql\data\ibtmp1' size is now 12 MB.
+2026-12-18 12:55:17 0 [Note] InnoDB: Waiting for purge to start
+2026-12-18 12:55:17 0 [Note] InnoDB: 10.4.32 started; log sequence number 300333; transaction id 170
+2026-12-18 12:55:17 0 [Note] InnoDB: Loading buffer pool(s) from C:\xampp destop\mysql\data\ib_buffer_pool
+2026-12-18 12:55:17 0 [Note] Plugin 'FEEDBACK' is disabled.
+2026-12-18 12:55:17 0 [Note] InnoDB: Buffer pool(s) load completed at 261218 12:55:17
+2026-12-18 12:55:17 0 [Note] Server socket created on IP: '::'.
