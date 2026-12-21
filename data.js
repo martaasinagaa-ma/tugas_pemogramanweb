@@ -14,8 +14,8 @@ function imgSrc(index) {
 
 const SITE = {
   nama: "UKM Filia of God",
-  slogan: "Bertumbuh dalam Iman,Berdaya dalam Potensi,Melayani dalam Kasih.",
-  alamat: "Sekretariat UKM Filia of God, Gedung Kemahasiswaan teologi Lt. 2, Kampus Utama",
+  slogan: "Bertumbuh dalam Iman, Berdaya dalam Potensi, Melayani dalam Kasih.",
+  alamat: "Sekretariat UKM Filia of God, Gedung Kemahasiswaan Teologi Lt. 2, Kampus Utama",
   instagram: "filiaofgod_",
   wa: "082259318543"
 };
@@ -170,8 +170,8 @@ const ALT_FOTO = [
   "Anggota UKM berfoto bersama di tangga taman kampus",
   "Anggota UKM berkegiatan bersama di ruang kelas berdekorasi warna-warni"
 ];
-PROGRAM.forEach(function (p) { p.alt = ALT_FOTO[p.foto] + " (foto program " + p.judul + ")"; });
-GALERI.forEach(function (g) { g.alt = ALT_FOTO[g.foto] + " (" + g.judul + ")"; });
+PROGRAM.forEach(function (p) { p.alt = ALT_FOTO[p.foto % ALT_FOTO.length] + " (foto program " + p.judul + ")"; });
+GALERI.forEach(function (g) { g.alt = ALT_FOTO[g.foto % ALT_FOTO.length] + " (" + g.judul + ")"; });
 
 const TIM = [
   { nama: "MARTA MARIA SINAGA", nim: "250305028", bagian: "Beranda, Tentang, Galeri, dan CSS utama", github: "https://github.com/martaasinagaa-ma/filia-of-god" },
