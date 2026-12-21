@@ -16,8 +16,8 @@ const SITE = {
   nama: "UKM Filia of God",
   slogan: "Bertumbuh dalam Iman,Berdaya dalam Potensi,Melayani dalam Kasih.",
   alamat: "Sekretariat UKM Filia of God, Gedung Kemahasiswaan teologi Lt. 2, Kampus Utama",
-  email: "filiaofgod@kampus.ac.id",
-  wa: "0812-3456-7890"
+  instagram: "filiaofgod_",
+  wa: "082259318543"
 };
 
 const KATEGORI = ["Kerohanian", "Pengembangan Diri", "Bahasa", "Pelayanan"];
