@@ -1,8 +1,3 @@
-/* ==========================================================
-   UKM Filia of God - fitur.js
-   Kuis Minat Pelayanan. Hasil disimpan di localStorage
-   (kunci: fog_kuis_v1) dan dimuat ulang saat halaman dibuka.
-   ========================================================== */
 (function () {
   "use strict";
 
@@ -10,30 +5,30 @@
   const KEY = "fog_kuis_v1";
   const KEY_RIWAYAT = "fog_kuis_riwayat_v1";
 
-  /* Setiap pilihan: [teks, kategori yang mendapat 1 poin] */
+     Nama kategori HARUS sama dengan KATEGORI di data.js. */
   const KUIS = [
     { t: "Di acara kampus, kamu paling nyaman berada di mana?", o: [
-      ["Di barisan ibadah dan doa", "Ibadah"], ["Di dapur atau bagian logistik", "Sosial"],
-      ["Di meja diskusi bersama teman", "Pelatihan"], ["Di panggung atau dekat alat musik", "Musik"]] },
+      ["Di barisan ibadah dan doa", "Kerohanian"], ["Di dapur atau bagian logistik", "Pelayanan"],
+      ["Di meja diskusi bersama teman", "Pengembangan Diri"], ["Di panggung sebagai MC atau pembicara", "Bahasa"]] },
     { t: "Waktu luang akhir pekan, kamu lebih suka...", o: [
-      ["Berlatih gitar, keyboard, atau bernyanyi", "Musik"], ["Membaca dan belajar hal baru", "Pelatihan"],
-      ["Mengunjungi orang yang membutuhkan", "Sosial"], ["Berdoa dan merenung dengan tenang", "Ibadah"]] },
+      ["Berlatih bercakap bahasa Inggris dengan teman", "Bahasa"], ["Membaca dan belajar hal baru", "Pengembangan Diri"],
+      ["Mengunjungi orang yang membutuhkan", "Pelayanan"], ["Berdoa dan merenung dengan tenang", "Kerohanian"]] },
     { t: "Teman bilang kamu itu...", o: [
-      ["Pendengar yang baik dan penuh doa", "Ibadah"], ["Penjelas yang sabar", "Pelatihan"],
-      ["Peduli dan sigap membantu", "Sosial"], ["Kreatif dan ekspresif", "Musik"]] },
+      ["Pendengar yang baik dan penuh doa", "Kerohanian"], ["Penjelas yang sabar", "Pengembangan Diri"],
+      ["Peduli dan sigap membantu", "Pelayanan"], ["Percaya diri dan senang bercerita", "Bahasa"]] },
     { t: "Kegiatan mana yang paling menarik bagimu?", o: [
-      ["Bakti sosial ke panti asuhan", "Sosial"], ["Retret dan pendalaman Alkitab", "Pelatihan"],
-      ["Ibadah raya mingguan", "Ibadah"], ["Paduan suara atau band ibadah", "Musik"]] },
+      ["Mendampingi anak-anak di pelayanan PAUD", "Pelayanan"], ["Kelas soft skill dan kepemimpinan", "Pengembangan Diri"],
+      ["Spiritual Class dan doa bersama", "Kerohanian"], ["English games dan storytelling", "Bahasa"]] },
     { t: "Apa yang ingin kamu dapatkan dari UKM ini?", o: [
-      ["Keterampilan baru dan jiwa kepemimpinan", "Pelatihan"], ["Kehidupan doa yang lebih kuat", "Ibadah"],
-      ["Kesempatan berbagi dengan sesama", "Sosial"], ["Wadah menyalurkan bakat seni", "Musik"]] }
+      ["Keterampilan baru dan jiwa kepemimpinan", "Pengembangan Diri"], ["Kehidupan doa yang lebih kuat", "Kerohanian"],
+      ["Kesempatan berbagi dengan sesama", "Pelayanan"], ["Keberanian berbicara bahasa Inggris", "Bahasa"]] }
   ];
 
   const HASIL = {
-    Ibadah: { judul: "Pelayan Ibadah dan Doa", teks: "Kamu tenang, peka, dan suka hadir bagi orang lain lewat doa. Bidang ibadah akan cocok untuk kamu." },
-    Sosial: { judul: "Pelayan Sosial", teks: "Kamu peduli dan suka bergerak langsung. Kegiatan sosial memberi ruang untuk kebaikan yang nyata." },
-    Pelatihan: { judul: "Pembelajar dan Pembina", teks: "Kamu senang belajar dan berbagi. Kelompok kecil dan pelatihan adalah tempat yang pas." },
-    Musik: { judul: "Pelayan Musik", teks: "Kamu punya rasa seni yang kuat. Tim musik dan paduan suara menunggu bakatmu." }
+    Kerohanian: { judul: "Pelayan Kerohanian", teks: "Kamu tenang, peka, dan suka hadir bagi orang lain lewat doa. Spiritual Class dan persekutuan doa akan cocok untukmu." },
+    "Pengembangan Diri": { judul: "Pembelajar dan Pembina", teks: "Kamu senang belajar dan berbagi. Kelas soft skill dan kepemimpinan adalah tempat yang pas." },
+    Bahasa: { judul: "Pembicara Muda", teks: "Kamu suka berekspresi dan ingin berani berbicara. English Club dan Fun Speaking akan melatih bakatmu." },
+    Pelayanan: { judul: "Pelayan Aksi Nyata", teks: "Kamu peduli dan suka bergerak langsung. Pelayanan anak dan kepanitiaan memberi ruang untuk kebaikan yang nyata." }
   };
 
   const form = document.getElementById("kuis-form");
@@ -44,7 +39,6 @@
   const resetBtn = document.getElementById("kuis-reset");
   if (!form || !host) return;
 
-  /* ---------- localStorage aman ---------- */
   function baca() {
     try {
       const data = JSON.parse(localStorage.getItem(KEY));
@@ -78,7 +72,6 @@
     document.getElementById("kuis-riwayat-kosong").hidden = daftar.length > 0;
   }
 
-  /* ---------- Render pertanyaan ---------- */
   host.innerHTML = KUIS.map(function (q, qi) {
     const opsi = q.o.map(function (o, oi) {
       const id = "q" + qi + "o" + oi;
@@ -108,7 +101,6 @@
     label.textContent = "Terjawab " + n + " dari " + KUIS.length;
   }
 
-  /* ---------- Hasil ---------- */
   function hitung(jawaban) {
     const skor = {};
     KATEGORI.forEach(function (k) { skor[k] = 0; });
@@ -137,7 +129,6 @@
       '<p style="margin:0">Disimpan di perangkat ini pada ' + esc(waktu) + ".</p></div>";
   }
 
-  /* ---------- Event ---------- */
   form.addEventListener("change", function (e) {
     updateProgress();
     const qi = e.target.name ? e.target.name.replace("q", "") : "";
@@ -177,7 +168,6 @@
     form.querySelector("input[type=radio]").focus();
   });
 
-  /* ---------- Muat data tersimpan ---------- */
   const tersimpan = baca();
   if (tersimpan) {
     tersimpan.jawaban.forEach(function (nilai, qi) {
