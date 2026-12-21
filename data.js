@@ -45,7 +45,6 @@ const PILAR = [
   }
 ];
 
-/* Program kerja / pelayanan (3 item) */
 const PROGRAM = [
   {
     id: 1,
