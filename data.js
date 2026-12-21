@@ -1,14 +1,5 @@
-/* ==========================================================
-   UKM Filia of God - data.js
-   Sumber data tunggal untuk: beranda, katalog, detail, galeri,
-   fitur, dan kontak. Dimuat SEBELUM main.js.
-   CATATAN: nama, tanggal, lokasi, dan jadwal di bawah adalah
-   contoh isian. Ganti dengan data asli UKM Anda.
-   ========================================================== */
-
 const IMG_DIR = "assets/img/";
 
-/* 5 foto asli dari ZIP */
 const FOTO = [
   "WhatsApp Image 2026-12-19 at 00.57.14.jpeg",
   "WhatsApp Image 2026-12-19 at 00.57.15.jpeg",
@@ -17,7 +8,6 @@ const FOTO = [
   "WhatsApp Image 2026-12-19 at 00.57.16 (2).jpeg"
 ];
 
-/* Ubah nama file menjadi URL aman (spasi dan tanda kurung) */
 function imgSrc(index) {
   return IMG_DIR + encodeURIComponent(FOTO[index % FOTO.length]);
 }
@@ -161,22 +151,19 @@ const PROGRAM = [
   },
 ];
 
-/* Id program unggulan untuk beranda (3 item) */
 const PROGRAM_UNGGULAN = [1, 2, 3];
 
-/* Galeri: 8 foto (5 asli + 3 variasi dengan keterangan berbeda) */
 const GALERI = [
-  { foto: 0, pos: "center", judul: "Diskusi kelompok di perpustakaan", lokasi: "Ruang Diskusi Perpustakaan", tanggal: "23 September 2026", pemotret: "Nama Anggota 1" },
-  { foto: 1, pos: "center", judul: "Foto bersama pengurus dan anggota", lokasi: "Ruang Sekretariat", tanggal: "12 September 2026", pemotret: "Nama Anggota 2" },
-  { foto: 2, pos: "center", judul: "Kebersamaan anggota di halaman kampus", lokasi: "Halaman Gedung Kemahasiswaan", tanggal: "5 September 2026", pemotret: "Nama Anggota 1" },
-  { foto: 3, pos: "center", judul: "Foto angkatan di tangga taman", lokasi: "Taman Kampus", tanggal: "3 Oktober 2026", pemotret: "Nama Anggota 2" },
-  { foto: 4, pos: "center", judul: "Kegiatan bersama di ruang kelas", lokasi: "Ruang Kelas Kampus", tanggal: "9 November 2026", pemotret: "Nama Anggota 1" },
-  { foto: 0, pos: "left center", judul: "Belajar Alkitab dalam kelompok kecil", lokasi: "Ruang Diskusi Perpustakaan", tanggal: "30 September 2026", pemotret: "Nama Anggota 2" },
-  { foto: 2, pos: "right center", judul: "Kebersamaan saat retret awal tahun ajaran", lokasi: "Villa pegunungan", tanggal: "14 Agustus 2026", pemotret: "Nama Anggota 1" },
-  { foto: 3, pos: "top center", judul: "Foto bersama setelah pelayanan", lokasi: "Taman Kampus", tanggal: "15 Desember 2026", pemotret: "Nama Anggota 2" }
+  { foto: 0, pos: "center", judul: "Diskusi kelompok di perpustakaan", lokasi: "Ruang Diskusi Perpustakaan", tanggal: "23 September 2026", pemotret: "Marta Sinaga" },
+  { foto: 1, pos: "center", judul: "Foto bersama pengurus dan anggota", lokasi: "Ruang Sekretariat", tanggal: "12 September 2026", pemotret: "Monica" },
+  { foto: 2, pos: "center", judul: "Kebersamaan anggota di halaman kampus", lokasi: "Halaman Gedung Kemahasiswaan", tanggal: "5 September 2026", pemotret: "Marta Sinaga" },
+  { foto: 3, pos: "center", judul: "Foto angkatan di tangga taman", lokasi: "Taman Kampus", tanggal: "3 Oktober 2026", pemotret: "Monica" },
+  { foto: 4, pos: "center", judul: "Kegiatan bersama di ruang kelas", lokasi: "Ruang Kelas Kampus", tanggal: "9 November 2026", pemotret: "Marta Sinaga" },
+  { foto: 0, pos: "left center", judul: "Belajar Alkitab dalam kelompok kecil", lokasi: "Ruang Diskusi Perpustakaan", tanggal: "30 September 2026", pemotret: "Monica" },
+  { foto: 2, pos: "right center", judul: "Kebersamaan saat retret awal tahun ajaran", lokasi: "Villa pegunungan", tanggal: "14 Agustus 2026", pemotret: "Marta Sinaga" },
+  { foto: 3, pos: "top center", judul: "Foto bersama setelah pelayanan", lokasi: "Taman Kampus", tanggal: "15 Desember 2026", pemotret: "Marta Sinaga" }
 ];
 
-/* Teks alt per foto (sesuai isi foto asli). Ubah di sini bila perlu. */
 const ALT_FOTO = [
   "Sekelompok mahasiswa berdiskusi mengelilingi meja di ruang perpustakaan",
   "Anggota UKM berfoto bersama di ruangan berpanel kayu",
@@ -187,18 +174,15 @@ const ALT_FOTO = [
 PROGRAM.forEach(function (p) { p.alt = ALT_FOTO[p.foto] + " (foto program " + p.judul + ")"; });
 GALERI.forEach(function (g) { g.alt = ALT_FOTO[g.foto] + " (" + g.judul + ")"; });
 
-/* Profil tim (2 anggota) - ganti dengan data asli */
 const TIM = [
-  { nama: "Nama Anggota 1", nim: "00000000001", bagian: "Beranda, Tentang, Galeri, dan CSS utama", github: "https://github.com/username-anggota-1/filia-of-god" },
-  { nama: "Nama Anggota 2", nim: "00000000002", bagian: "Katalog, Detail, Fitur, dan Kontak", github: "https://github.com/username-anggota-2/filia-of-god" }
+  { nama: "MARTA MARIA SINAGA", nim: "250305028", bagian: "Beranda, Tentang, Galeri, dan CSS utama", github: "https://github.com/https://github.com/martaasinagaa-ma/filia-of-god" },
+  { nama: "MONICA", nim: "250305054", bagian: "Katalog, Detail, Fitur, dan Kontak", github: "https://github.com/moniciting-lang/filia-of-god" }
 ];
 
-/* ---------- Helper data ---------- */
 function getProgramById(id) {
   return PROGRAM.find(function (p) { return p.id === Number(id); }) || null;
 }
 
-/* Program terkait: kategori sama dulu, lalu diisi dari program lain */
 function getRelated(id, max) {
   const current = getProgramById(id);
   if (!current) return [];
