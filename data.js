@@ -174,7 +174,7 @@ PROGRAM.forEach(function (p) { p.alt = ALT_FOTO[p.foto] + " (foto program " + p.
 GALERI.forEach(function (g) { g.alt = ALT_FOTO[g.foto] + " (" + g.judul + ")"; });
 
 const TIM = [
-  { nama: "MARTA MARIA SINAGA", nim: "250305028", bagian: "Beranda, Tentang, Galeri, dan CSS utama", github: "https://github.com/https://github.com/martaasinagaa-ma/filia-of-god" },
+  { nama: "MARTA MARIA SINAGA", nim: "250305028", bagian: "Beranda, Tentang, Galeri, dan CSS utama", github: "https://github.com/martaasinagaa-ma/filia-of-god" },
   { nama: "MONICA", nim: "250305054", bagian: "Katalog, Detail, Fitur, dan Kontak", github: "https://github.com/moniciting-lang/filia-of-god" }
 ];
 
