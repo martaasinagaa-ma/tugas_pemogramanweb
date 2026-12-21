@@ -1,17 +1,11 @@
-/* ==========================================================
-   UKM Filia of God - fitur.js
-   Kuis Minat Pelayanan. Hasil disimpan di localStorage
-   (kunci: fog_kuis_v1) dan dimuat ulang saat halaman dibuka.
-   ========================================================== */
-(function () {
-  "use strict";
-
-  const esc = FOG.escapeHtml;
-  const KEY = "fog_kuis_v1";
-  const KEY_RIWAYAT = "fog_kuis_riwayat_v1";
-
-  /* Setiap pilihan: [teks, kategori yang mendapat 1 poin].
-     Nama kategori HARUS sama dengan KATEGORI di data.js. */
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beranda | UKM Filia of God</title>
+  <meta name="description" content="UKM Filia of God adalah komunitas mahasiswa yang beribadah, berkembang, dan melayani bersama di kampus.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap">
   <link rel="stylesheet" href="style.css">
@@ -28,7 +22,7 @@
            width="1280" height="720" fetchpriority="high">
       <div class="container">
         <h1 id="judul-utama">UKM Filia of God: Learn English Together</h1>
-        <p>Bersahabat dalam kasih, bertumbuh dalam iman dan mengembangkan public speaking. Kami beribadah, belajar dan ,mengembangkan skill berbahasa inggris dan mental dalam berbicara depan umum. Semua mahasiswa boleh bergabung.</p>
+        <p>Bersahabat dalam kasih, bertumbuh dalam iman, dan mengembangkan public speaking. Kami beribadah, belajar, dan mengembangkan skill bahasa Inggris serta mental berbicara di depan umum. Semua mahasiswa boleh bergabung.</p>
         <a class="btn" href="katalog.html">Jelajahi program</a>
       </div>
     </section>
@@ -37,7 +31,7 @@
       <div class="container">
         <div class="section-head">
           <h2 id="judul-pilar">Empat hal yang kami jaga</h2>
-          <p>Setiap kegiatan UKM berangkat dari tiga pilar ini.</p>
+          <p>Setiap kegiatan UKM berangkat dari empat pilar ini.</p>
         </div>
         <div class="grid grid-3" id="pilar-list"></div>
       </div>
