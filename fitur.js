@@ -1,3 +1,8 @@
+/* ==========================================================
+   UKM Filia of God - fitur.js
+   Kuis Minat Pelayanan. Hasil disimpan di localStorage
+   (kunci: fog_kuis_v1) dan dimuat ulang saat halaman dibuka.
+   ========================================================== */
 (function () {
   "use strict";
 
@@ -5,6 +10,7 @@
   const KEY = "fog_kuis_v1";
   const KEY_RIWAYAT = "fog_kuis_riwayat_v1";
 
+  /* Setiap pilihan: [teks, kategori yang mendapat 1 poin].
      Nama kategori HARUS sama dengan KATEGORI di data.js. */
   const KUIS = [
     { t: "Di acara kampus, kamu paling nyaman berada di mana?", o: [
